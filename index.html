@@ -163,7 +163,8 @@ body.modo-mus #temas,body.modo-mus #filtros,body.modo-mus #grid,body.modo-mus he
 .mgb button{min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);font:600 15px Archivo,sans-serif;padding:0 12px;cursor:pointer}
 .mgb button.on{background:var(--ok);border-color:var(--ok);color:#fff}
 .mg[data-g=rel] .mgb button[data-v=fora].on,.mg[data-g=rel] .mgb button[data-v=fase].on{background:var(--acc);border-color:var(--acc)}
-.mg[data-g=rel] .mgb button[data-v=naolembro].on,.mg[data-g=rel] .mgb button[data-v=clima].on{background:var(--mut);border-color:var(--mut)}
+.mgb button[data-g=clima]{border-style:dashed}
+.mg[data-g=rel] .mgb button[data-v=naolembro].on,.mgb button[data-g=clima].on,.mg[data-g=clima] .mgb button.on{background:var(--mut);border-color:var(--mut)}
 .mg[data-g=en] .mgb button.on{background:var(--star);border-color:var(--star);color:#000}
 #mfMaisBtn{margin-top:14px;width:100%;min-height:48px;border-radius:12px;border:1px dashed var(--line);background:none;font:700 15px Archivo,sans-serif;cursor:pointer}
 .mfnota{display:flex;gap:6px;margin-top:14px}
@@ -489,7 +490,8 @@ Promise.all([fetch('videos.json').then(r=>r.json()),fetch('recomenda.json').then
 let MUS=[],ML={},mf='sem',mMostra=60,mfLista=[],mfI=0,mfMais=false,mNotaT=null;
 try{mfMais=localStorage.getItem('mus:mais')==='1';}catch(e){}
 const MG=[
- {k:'rel',um:true,t:'⭐ Ainda é sua?',o:[['amo','❤️ Amo, é minha'],['gosto','👍 Ainda curto'],['fase','🕰️ Era de outra fase'],['fora','🗑️ Não combina mais'],['naolembro','🤷 Não lembro dessa'],['clima','😶 Não estou no clima agora (decido depois)']]},
+ {k:'rel',um:true,t:'⭐ Ainda é sua?',o:[['amo','❤️ Amo, é minha'],['gosto','👍 Ainda curto'],['fase','🕰️ Era de outra fase'],['fora','🗑️ Não combina mais'],['naolembro','🤷 Não lembro dessa']]},
+ {k:'clima',t:'😶 No momento',d:'pode marcar junto com Amo ou Curto',o:[['sim','😶 Não estou no clima agora (decido depois)']]},
  {k:'en',um:true,t:'⚡ Energia',o:[['agitada','🔥 Agitada'],['animada','⚡ Animada'],['media','🎵 No meio'],['tranquila','😌 Tranquila']]},
  {k:'uso',t:'🏃 Esteira ou pedalar',d:'pode marcar mais de um',o:[['esteira','🏃 Esteira'],['meio','🌗 Meio termo: lenta pra pedalar'],['pedalar','🚴 Pedalar']]},
  {k:'treino',t:'🏋️ Momento do treino',d:'pode marcar mais de um',o:[['comeco','⏱️ Começar (aquecer)'],['pesado','💥 Hora mais pesada'],['final','🏁 Final (desacelerar)']]},
@@ -500,26 +502,28 @@ const MG=[
 const MROT={'en:melancolica':'🌧️ Melancólica'}; MG.forEach(g=>g.o.forEach(([v,t])=>MROT[g.k+':'+v]=t));
 const PALP={esteira:'🏃 esteira',pedalar:'🚴 pedalar',calma:'🌗 meio termo'};
 const escM=t=>String(t||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-function mv(id){const o=ML[id]||{}; if(o.l&&!o.uso){o.uso=o.l.filter(x=>x==='esteira'||x==='pedalar'); if(o.l.includes('calma'))o.uso.push('relaxar'); if(o.l.includes('fora')&&!o.rel)o.rel='fora';} return o;}
-const mFeita=o=>['rel','en','uso','treino','sen','ver','ext'].some(k=>Array.isArray(o[k])?o[k].length:!!o[k]);
+function mv(id){const o=ML[id]||{}; if(o.l&&!o.uso){o.uso=o.l.filter(x=>x==='esteira'||x==='pedalar'); if(o.l.includes('calma'))o.uso.push('relaxar'); if(o.l.includes('fora')&&!o.rel)o.rel='fora';} if(o.rel==='clima'){o.rel=''; if(!(o.clima||[]).includes('sim'))o.clima=[...(o.clima||[]),'sim'];} return o;}
+const mFeita=o=>['rel','clima','en','uso','treino','sen','ver','ext'].some(k=>Array.isArray(o[k])?o[k].length:!!o[k]);
 const mTem=(id,k,v)=>{const o=mv(id),x=o[k]; return Array.isArray(x)?x.includes(v):x===v;};
 const mCapa=(m,cls)=>`<span class="mcap${cls||''}" role="img" aria-label="Capa de ${escM(m.t)}" style="background-image:url(capas-m/s${m.sp}.jpg);background-position:${(m.k%10)/9*100}% ${Math.floor(m.k/10)/9*100}%"></span>`;
 function mPassa(m,f){const o=mv(m.id),r=o.rel;
-  if(f==='sem')return !mFeita(o); if(f==='todas')return true; if(f==='fora')return r==='fora'; if(f==='fase')return r==='fase'; if(f==='naolembro')return r==='naolembro'; if(f==='clima')return r==='clima';
-  if(r==='fora'||r==='clima')return false;
+  if(f==='sem')return !mFeita(o); if(f==='todas')return true; if(f==='fora')return r==='fora'; if(f==='fase')return r==='fase'; if(f==='naolembro')return r==='naolembro'; if(f==='clima')return (o.clima||[]).length>0;
+  if(r==='fora')return false;
   if(f==='amo')return r==='amo'; if(f==='rel')return r==='amo'||r==='gosto'; if(f==='agitada')return o.en==='agitada'; if(f==='falas')return o.ver==='falas';
   return (o.uso||[]).includes(f);}
 function mFiltra(){const q=($('#mBusca').value||'').toLowerCase().trim(); return MUS.filter(m=>mPassa(m,mf)&&(!q||(m.t+' '+m.c).toLowerCase().includes(q)));}
 let mSelModo=false; const mSel=new Set();
 const MLINHA=[['rel','É sua?'],['en','Energia'],['uso','Treino']];
-const MCURTO={'rel:amo':'❤️ Amo','rel:gosto':'👍 Curto','rel:fase':'🕰️ Outra fase','rel:fora':'🗑️ Não combina','rel:naolembro':'🤷 Não lembro','rel:clima':'😶 Sem clima agora','en:agitada':'🔥 Agitada','en:animada':'⚡ Animada','en:media':'🎵 No meio','en:tranquila':'😌 Tranquila','uso:esteira':'🏃 Esteira','uso:meio':'🌗 Lenta pedalando','uso:pedalar':'🚴 Pedalar'};
-function resumo(id,sem){const o=mv(id),p=[]; ['rel','en','uso','treino','sen','ver','ext','est'].filter(k=>!(sem||[]).includes(k)).forEach(k=>{const x=o[k]; (Array.isArray(x)?x:x?[x]:[]).forEach(v=>{if(MROT[k+':'+v])p.push(MROT[k+':'+v]);});});
+const MSK=['rel','clima','en','uso'];
+const mBtnClima=id=>{const on=mTem(id,'clima','sim'); return `<button data-g="clima" data-v="sim" class="${on?'on':''}" aria-pressed="${on}">${MCURTO['clima:sim']}</button>`;};
+const MCURTO={'rel:amo':'❤️ Amo','rel:gosto':'👍 Curto','rel:fase':'🕰️ Outra fase','rel:fora':'🗑️ Não combina','rel:naolembro':'🤷 Não lembro','clima:sim':'😶 Sem clima agora','en:agitada':'🔥 Agitada','en:animada':'⚡ Animada','en:media':'🎵 No meio','en:tranquila':'😌 Tranquila','uso:esteira':'🏃 Esteira','uso:meio':'🌗 Lenta pedalando','uso:pedalar':'🚴 Pedalar'};
+function resumo(id,sem){const o=mv(id),p=[]; ['rel','clima','en','uso','treino','sen','ver','ext','est'].filter(k=>!(sem||[]).includes(k)).forEach(k=>{const x=o[k]; (Array.isArray(x)?x:x?[x]:[]).forEach(v=>{if(MROT[k+':'+v])p.push(MROT[k+':'+v]);});});
   if(o.n)p.push('📝 '+o.n.slice(0,60)); return p.length?'<div class="mres">'+p.map(x=>'<span>'+escM(x)+'</span>').join('')+'</div>':'';}
-const mBotoesLinha=id=>MLINHA.map(([k,l])=>{const g=MG.find(x=>x.k===k); return `<div class="mg" data-g="${k}"><span class="mgl">${l}</span><div class="mgb">${g.o.map(([v])=>`<button data-v="${v}" class="${mTem(id,k,v)?'on':''}" aria-pressed="${mTem(id,k,v)}">${MCURTO[k+':'+v]}</button>`).join('')}</div></div>`;}).join('');
-function mRow(m){const o=mv(m.id),s=mSel.has(m.id),sk=MLINHA.map(x=>x[0]);
+const mBotoesLinha=id=>MLINHA.map(([k,l])=>{const g=MG.find(x=>x.k===k); return `<div class="mg" data-g="${k}"><span class="mgl">${l}</span><div class="mgb">${g.o.map(([v])=>`<button data-v="${v}" class="${mTem(id,k,v)?'on':''}" aria-pressed="${mTem(id,k,v)}">${MCURTO[k+':'+v]}</button>`).join('')}${k==='rel'?mBtnClima(id):''}</div></div>`;}).join('');
+function mRow(m){const o=mv(m.id),s=mSel.has(m.id),sk=MSK;
   return `<div class="mrow${mFeita(o)?' feita':''}${o.rel==='fora'?' fora':''}${mSelModo?' selmode':''}${s?' sel':''}" data-id="${m.id}">
   <button class="mabre" aria-label="${mSelModo?(s?'Desmarcar ':'Selecionar ')+escM(m.t):'Abrir '+escM(m.t)+' com todos os botões'}">${mSelModo?`<span class="mchk">${s?'☑️':'⬜'}</span>`:''}${mCapa(m)}</button>
-  <div class="minfo"><div class="mt">${escM(m.t)}</div><div class="mc">${escM(m.c||'')}${m.d?' · '+Math.round(m.d)+' min':''}</div><a class="mouvir" href="https://www.youtube.com/watch?v=${encodeURIComponent(m.id)}" target="_blank" rel="noopener" aria-label="Ouvir ${escM(m.t)} no YouTube">▶️ Ouvir pra lembrar</a>${resumo(m.id,mSelModo?[]:sk)}</div>
+  <div class="minfo"><div class="mt">${escM(m.t)}</div><div class="mc">${escM(m.c||'')}${m.d?' · '+Math.round(m.d)+' min':''}</div>${mSelModo?'':`<a class="mouvir" href="https://www.youtube.com/watch?v=${encodeURIComponent(m.id)}" target="_blank" rel="noopener" aria-label="Ouvir ${escM(m.t)} no YouTube">▶️ Ouvir pra lembrar</a>`}${resumo(m.id,mSelModo?[]:sk)}</div>
   ${mSelModo?'':`<div class="mlinha">${mBotoesLinha(m.id)}</div><button class="mmais">➕ Mais botões: treino, versão, nota</button>`}</div>`;}
 function mConta(){const c={};['sem','amo','rel','esteira','meio','pedalar','agitada','falas','fase','naolembro','clima','fora','todas'].forEach(k=>c[k]=MUS.filter(m=>mPassa(m,k)).length);
   Object.keys(c).forEach(k=>{const e=$('#m-'+k); if(e)e.textContent=' '+c[k];});
@@ -527,7 +531,7 @@ function mConta(){const c={};['sem','amo','rel','esteira','meio','pedalar','agit
   $('#mTxt').textContent=`Você classificou ${feitas} de ${MUS.length} músicas · faltam ${c.sem}`;}
 function mRender(){if(!MUS.length){$('#mInfo').textContent='Carregando as músicas…';return;}
   mConta(); const L=mFiltra();
-  const ids=L.filter(m=>{const r=mv(m.id).rel; return (r!=='fora'&&r!=='clima')||mf===r;}).map(m=>m.id).sort(()=>Math.random()-.5).slice(0,50);
+  const ids=L.filter(m=>{const o=mv(m.id),cl=(o.clima||[]).length>0; return (o.rel!=='fora'||mf==='fora')&&(!cl||mf==='clima');}).map(m=>m.id).sort(()=>Math.random()-.5).slice(0,50);
   const a=$('#mTocar'); a.href=ids.length?'https://www.youtube.com/watch_videos?video_ids='+ids.join(','):'#'; a.style.opacity=ids.length?1:.4;
   $('#mInfo').textContent=L.length?(mSelModo?`${L.length} músicas aqui. Toque nas músicas pra selecionar e depois em ✏️ Marcar.`:`${L.length} músicas aqui. Toque nos botões embaixo de cada capa, ou na capa pra ver todos.`):'Nenhuma música nesse filtro ainda.';
   $('#mLista').innerHTML=L.slice(0,mMostra).map(mRow).join('')+(L.length>mMostra?`<button id="mMais" style="width:100%;min-height:48px;border-radius:12px;border:1px solid var(--line);background:none;font:700 15px Archivo,sans-serif;cursor:pointer">Mostrar mais ${Math.min(60,L.length-mMostra)}</button>`:'');}
@@ -558,14 +562,14 @@ $('#mfCorpo').addEventListener('click',e=>{const m=mfAtual(); if(!m)return;
   let val; if(g.um)val=o[g.k]===v?'':v; else {const a=[...(o[g.k]||[])]; val=a.includes(v)?a.filter(x=>x!==v):[...a,v];}
   mSalva(m.id,{[g.k]:val});
   b.closest('.mgb').querySelectorAll('button').forEach(x=>{const on=g.um?x.dataset.v===val:val.includes(x.dataset.v); x.classList.toggle('on',on); x.setAttribute('aria-pressed',on);});
-  if(g.k==='rel'&&(val==='fora'||val==='naolembro'||val==='clima'))setTimeout(()=>{if(mfAtual()&&mfAtual().id===m.id)mfAnda(1);},450);});
+  if(g.k==='rel'&&(val==='fora'||val==='naolembro'))setTimeout(()=>{if(mfAtual()&&mfAtual().id===m.id)mfAnda(1);},450);});
 $('#mfCorpo').addEventListener('input',e=>{if(e.target.id!=='mfNota')return; clearTimeout(mNotaT); mNotaT=setTimeout(mfGuardaNota,900);});
 $('#mfSair').addEventListener('click',mfSai); $('#mfAnt').addEventListener('click',()=>mfAnda(-1)); $('#mfProx').addEventListener('click',()=>mfAnda(1));
 document.addEventListener('keydown',e=>{if($('#mFoco').hidden||e.target.tagName==='TEXTAREA')return; if(e.key==='ArrowRight')mfAnda(1); else if(e.key==='ArrowLeft')mfAnda(-1); else if(e.key==='Escape')mfSai();});
 $('#mUma').addEventListener('click',()=>{const L=mFiltra(); mfAbre(L.map(m=>m.id),0);});
 function mPintaLinha(r){const id=r.dataset.id,o=mv(id); r.classList.toggle('feita',mFeita(o)); r.classList.toggle('fora',o.rel==='fora');
-  r.querySelectorAll('.mlinha .mg').forEach(gd=>{const k=gd.dataset.g; gd.querySelectorAll('button').forEach(x=>{const on=mTem(id,k,x.dataset.v); x.classList.toggle('on',on); x.setAttribute('aria-pressed',on);});});
-  const i=r.querySelector('.minfo .mres'); if(i)i.remove(); const nr=resumo(id,MLINHA.map(x=>x[0])); if(nr)r.querySelector('.minfo').insertAdjacentHTML('beforeend',nr);}
+  r.querySelectorAll('.mlinha .mg').forEach(gd=>{const k=gd.dataset.g; gd.querySelectorAll('button').forEach(x=>{const on=mTem(id,x.dataset.g||k,x.dataset.v); x.classList.toggle('on',on); x.setAttribute('aria-pressed',on);});});
+  const i=r.querySelector('.minfo .mres'); if(i)i.remove(); const nr=resumo(id,MSK); if(nr)r.querySelector('.minfo').insertAdjacentHTML('beforeend',nr);}
 function mAplica(id,k,v,forca){const g=MG.find(x=>x.k===k),o=mv(id); let val;
   if(g.um)val=forca==='tira'?'':forca==='poe'?v:(o[k]===v?'':v);
   else{const a=[...(o[k]||[])]; const tem=a.includes(v); val=(forca==='tira'||(!forca&&tem))?a.filter(x=>x!==v):(tem?a:[...a,v]);}
@@ -576,7 +580,7 @@ $('#mSelBtn').addEventListener('click',()=>mSelLiga(!mSelModo));
 $('#mLista').addEventListener('click',e=>{if(e.target.id==='mMais'){mMostra+=60; mRender(); return;}
   if(e.target.closest('a'))return; const r=e.target.closest('.mrow'); if(!r)return; const id=r.dataset.id;
   if(mSelModo){if(mSel.has(id))mSel.delete(id); else mSel.add(id); r.outerHTML=mRow(MUS.find(m=>m.id===id)); mBarraPinta(); return;}
-  const b=e.target.closest('.mlinha .mgb button'); if(b){mAplica(id,b.closest('.mg').dataset.g,b.dataset.v); mPintaLinha(r); mConta(); return;}
+  const b=e.target.closest('.mlinha .mgb button'); if(b){mAplica(id,b.dataset.g||b.closest('.mg').dataset.g,b.dataset.v); mPintaLinha(r); mConta(); return;}
   if(e.target.closest('.mabre,.minfo,.mmais')){const L=mFiltra().map(m=>m.id); mfAbre(L,L.indexOf(id));}});
 $('#mbLimpa').addEventListener('click',()=>{mSel.clear(); mBarraPinta(); mRender();});
 $('#mbTela').addEventListener('click',()=>{mFiltra().slice(0,mMostra).forEach(m=>mSel.add(m.id)); mBarraPinta(); mRender();});
