@@ -502,12 +502,12 @@ function mv(id){const o=ML[id]||{}; if(o.l&&!o.uso){o.uso=o.l.filter(x=>x==='est
 const mFeita=o=>['rel','en','uso','treino','sen','ver','ext'].some(k=>Array.isArray(o[k])?o[k].length:!!o[k]);
 const mTem=(id,k,v)=>{const o=mv(id),x=o[k]; return Array.isArray(x)?x.includes(v):x===v;};
 const mCapa=(m,cls)=>`<span class="mcap${cls||''}" role="img" aria-label="Capa de ${escM(m.t)}" style="background-image:url(capas-m/s${m.sp}.jpg);background-position:${(m.k%10)/9*100}% ${Math.floor(m.k/10)/9*100}%"></span>`;
-function passa(m,f){const o=mv(m.id),r=o.rel;
+function mPassa(m,f){const o=mv(m.id),r=o.rel;
   if(f==='sem')return !mFeita(o); if(f==='todas')return true; if(f==='fora')return r==='fora'; if(f==='fase')return r==='fase'; if(f==='naolembro')return r==='naolembro';
   if(r==='fora')return false;
   if(f==='amo')return r==='amo'; if(f==='rel')return r==='amo'||r==='gosto'; if(f==='agitada')return o.en==='agitada'; if(f==='falas')return o.ver==='falas';
   return (o.uso||[]).includes(f);}
-function mFiltra(){const q=($('#mBusca').value||'').toLowerCase().trim(); return MUS.filter(m=>passa(m,mf)&&(!q||(m.t+' '+m.c).toLowerCase().includes(q)));}
+function mFiltra(){const q=($('#mBusca').value||'').toLowerCase().trim(); return MUS.filter(m=>mPassa(m,mf)&&(!q||(m.t+' '+m.c).toLowerCase().includes(q)));}
 let mSelModo=false; const mSel=new Set();
 const MLINHA=[['rel','É sua?'],['en','Energia'],['uso','Treino']];
 const MCURTO={'rel:amo':'❤️ Amo','rel:gosto':'👍 Curto','rel:fase':'🕰️ Outra fase','rel:fora':'🗑️ Não combina','rel:naolembro':'🤷 Não lembro','en:agitada':'🔥 Agitada','en:animada':'⚡ Animada','en:media':'🎵 No meio','en:tranquila':'😌 Tranquila','uso:esteira':'🏃 Esteira','uso:meio':'🌗 Lenta pedalando','uso:pedalar':'🚴 Pedalar'};
@@ -519,7 +519,7 @@ function mRow(m){const o=mv(m.id),s=mSel.has(m.id),sk=MLINHA.map(x=>x[0]);
   <button class="mabre" aria-label="${mSelModo?(s?'Desmarcar ':'Selecionar ')+escM(m.t):'Abrir '+escM(m.t)+' com todos os botões'}">${mSelModo?`<span class="mchk">${s?'☑️':'⬜'}</span>`:''}${mCapa(m)}</button>
   <div class="minfo"><div class="mt">${escM(m.t)}</div><div class="mc">${escM(m.c||'')}${m.d?' · '+Math.round(m.d)+' min':''}</div>${resumo(m.id,mSelModo?[]:sk)}</div>
   ${mSelModo?'':`<div class="mlinha">${mBotoesLinha(m.id)}</div><button class="mmais">➕ Mais botões: treino, versão, nota</button>`}</div>`;}
-function mConta(){const c={};['sem','amo','rel','esteira','meio','pedalar','agitada','falas','fase','naolembro','fora','todas'].forEach(k=>c[k]=MUS.filter(m=>passa(m,k)).length);
+function mConta(){const c={};['sem','amo','rel','esteira','meio','pedalar','agitada','falas','fase','naolembro','fora','todas'].forEach(k=>c[k]=MUS.filter(m=>mPassa(m,k)).length);
   Object.keys(c).forEach(k=>{const e=$('#m-'+k); if(e)e.textContent=' '+c[k];});
   const feitas=MUS.length-c.sem; $('#mFill').style.width=(MUS.length?feitas/MUS.length*100:0)+'%';
   $('#mTxt').textContent=`Você classificou ${feitas} de ${MUS.length} músicas · faltam ${c.sem}`;}
