@@ -34,6 +34,8 @@ input[type=search]{flex:1 1 180px}
 .temas button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 #aviso{max-width:1240px;margin:4px auto 0;padding:0 16px;color:var(--mut);font-size:14px}
 #aviso:empty{display:none}
+#nvStatus{max-width:1240px;margin:2px auto 0;padding:0 16px;color:var(--mut);font-size:13px}
+#nvStatus:empty{display:none}
 main{max-width:1240px;margin:0 auto;padding:10px 16px 60px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
 .card.nota5{border-color:var(--star);box-shadow:0 0 0 2px var(--star)}
@@ -235,6 +237,7 @@ body.modo-mus #temas,body.modo-mus #filtros,body.modo-mus #grid,body.modo-mus he
 </div>
 </header>
 <p id="aviso"></p>
+<p id="nvStatus" role="status"></p>
 <main id="grid" aria-live="polite"></main>
 <section id="musica" hidden aria-label="Minhas músicas">
 <div class="prog" id="mProg"><div class="pbar" role="progressbar" aria-label="Músicas classificadas" aria-valuemin="0" aria-valuemax="100"><i id="mFill"></i></div><span id="mTxt"></span></div>
@@ -266,7 +269,7 @@ body.modo-mus #temas,body.modo-mus #filtros,body.modo-mus #grid,body.modo-mus he
 </div>
 <dialog id="dlgExp" aria-label="Mandar as escolhas pro Claude">
 <p style="font-size:18px;font-weight:800;margin-top:0">📤 Mandar pro Claude</p>
-<p>Suas notas e músicas ficam salvas <b>neste aparelho</b>. Pra eu ler, toque em <b>Copiar</b> e cole na conversa comigo.</p>
+<p>☁️ Suas notas e músicas <b>já vão sozinhas pro Claude</b> pela nuvem, e ficam iguais no celular e no tablet. Estes botões são só reserva: copiar, baixar ou trazer de um arquivo.</p>
 <div class="expb"><button id="expCopia" class="pri">📋 Copiar minhas escolhas</button><button id="expBaixa">💾 Baixar como arquivo</button><label for="expArq">📥 Trazer de um arquivo</label><input type="file" id="expArq" accept=".json,application/json" hidden></div>
 <p id="expMsg" role="status"></p>
 <button id="expFecha" style="min-height:48px;width:100%;border-radius:12px;border:1px solid var(--line);background:none;color:var(--ink);font:700 16px Archivo,sans-serif;cursor:pointer">Fechar</button>
@@ -399,14 +402,14 @@ function render(){
 function marca(id,t){document.querySelectorAll(sel(id)+' .salvo').forEach(el=>el.textContent=t);}
 function salva(id,parcial){
   const n={...nota(id),...parcial,id,em:Date.now()}; N[id]=n; pinta(id); contadores();
-  if(!db){try{localStorage.setItem('nota:'+id,JSON.stringify(n));}catch(e){} marca(id,'salvo neste aparelho ✓'); return;}
+  if(!db){try{localStorage.setItem('nota:'+id,JSON.stringify(n));}catch(e){} marca(id,'salvo ✓'); nvAgenda(); return;}
   marca(id,'salvando…');
   filaSalvar[id]=(filaSalvar[id]||Promise.resolve()).then(()=>db.doc('notas/'+id).set(N[id])).then(()=>marca(id,'salvo ✓'),()=>marca(id,'não salvou, tente de novo'));
 }
 function salvaCanal(nome,s){
   const k=cid(nome); C[k]={id:k,c:nome,s,em:Date.now()};
   document.querySelectorAll(`.card[data-cid="${k}"]`).forEach(pintaCanal);
-  if(!db){try{localStorage.setItem('canal:'+k,JSON.stringify(C[k]));}catch(e){} return;}
+  if(!db){try{localStorage.setItem('canal:'+k,JSON.stringify(C[k]));}catch(e){} nvAgenda(); return;}
   filaCanal[k]=(filaCanal[k]||Promise.resolve()).then(()=>db.doc('canais/'+k).set(C[k])).catch(()=>{aviso.textContent='Não salvou a nota do canal. Tente de novo.';});
 }
 
@@ -537,7 +540,7 @@ function mRender(){if(!MUS.length){$('#mInfo').textContent='Carregando as músic
   $('#mLista').innerHTML=L.slice(0,mMostra).map(mRow).join('')+(L.length>mMostra?`<button id="mMais" style="width:100%;min-height:48px;border-radius:12px;border:1px solid var(--line);background:none;font:700 15px Archivo,sans-serif;cursor:pointer">Mostrar mais ${Math.min(60,L.length-mMostra)}</button>`:'');}
 function mSalva(id,parcial){const o={...mv(id),...parcial,id,em:new Date().toISOString()}; delete o.l; ML[id]=o;
   const ok=()=>{const e=$('#mfSalvo'); if(e&&mfAtual()&&mfAtual().id===id)e.textContent='salvo ✓';};
-  if(!db){try{localStorage.setItem('mus:'+id,JSON.stringify(o));}catch(e){} const e=$('#mfSalvo'); if(e)e.textContent='salvo neste aparelho ✓'; return;}
+  if(!db){try{localStorage.setItem('mus:'+id,JSON.stringify(o));}catch(e){} const e=$('#mfSalvo'); if(e)e.textContent='salvo ✓'; nvAgenda(); return;}
   db.doc('musicas/'+id).set(o).then(ok,()=>{const e=$('#mfSalvo'); if(e)e.textContent='não salvou, toque de novo';});}
 const mfAtual=()=>MUS.find(m=>m.id===mfLista[mfI]);
 function mfPinta(){const m=mfAtual(); if(!m){mfSai(); return;} const o=mv(m.id);
@@ -603,10 +606,42 @@ try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i); if(k&&k.
 
 const tEm=x=>typeof x==='number'?x:(Date.parse(x)||0);
 function junta(o,alvo){if(!o||!o.id)return false; const a=alvo[o.id]; if(a&&tEm(a.em)>=tEm(o.em))return false; alvo[o.id]=o; return true;}
-fetch('minhas_escolhas.json').then(r=>r.ok?r.json():null).then(x=>{if(!x)return;
+const baseP=fetch('minhas_escolhas.json').then(r=>r.ok?r.json():null).then(x=>{if(!x)return;
   (x.notas||[]).forEach(o=>junta(o,N)); (x.canais||[]).forEach(o=>junta(o,C)); (x.musicas||[]).forEach(o=>junta(o,ML));
   if(V.length&&foco.hidden)render(); if(!$('#musica').hidden&&$('#mFoco').hidden)mRender();}).catch(()=>{});
 function escolhas(){return {exportado:new Date().toISOString(),notas:Object.values(N),canais:Object.values(C),musicas:Object.values(ML).filter(o=>o&&o.id&&Object.keys(o).some(k=>!['id','em'].includes(k)))};}
+// ===== Nuvem (17/12/2026): as escolhas vão sozinhas pro cofre do Claude e voltam (celular e tablet iguais) =====
+// Cofre: Cloudflare Worker + D1 (pasta sincronizar/ no PC). Só troca uma escolha por outra mais nova, nunca apaga.
+const NUVEM='https://notas-sync.volley-sync.workers.dev', NV_TIPO={notas:'n',canais:'c',musicas:'m'}, NV_LS={notas:'nota:',canais:'canal:',musicas:'mus:'}, NV_ALVO=()=>({notas:N,canais:C,musicas:ML});
+let nvEnv={},nvT=null,nvRodando=false,nvDeNovo=false;
+try{nvEnv=JSON.parse(localStorage.getItem('nuvem:env')||'{}')||{};}catch(e){nvEnv={};}
+function nvStatus(t){const e=$('#nvStatus'); if(e)e.textContent=t;}
+function nvGuardaEnv(){try{localStorage.setItem('nuvem:env',JSON.stringify(nvEnv));}catch(e){}}
+function nvPendentes(){const x=escolhas(),l=[];
+  for(const campo in NV_TIPO)(x[campo]||[]).forEach(o=>{if(!o||!o.id)return; const em=tEm(o.em); if(em&&nvEnv[NV_TIPO[campo]+':'+o.id]!==em)l.push([campo,o]);});
+  return l;}
+async function nvManda(){if(db)return; if(nvRodando){nvDeNovo=true; return;} nvRodando=true;
+  try{const l=nvPendentes(); if(!l.length){nvStatus('☁️ Tudo guardado na nuvem ✓'); return;}
+    nvStatus(`☁️ Enviando ${l.length} ${l.length===1?'escolha':'escolhas'}…`);
+    let i=0;
+    while(i<l.length){const corpo={notas:[],canais:[],musicas:[]},fatia=[]; let tam=40;
+      while(i<l.length&&fatia.length<800){const [c,o]=l[i],t=JSON.stringify(o).length+1; if(fatia.length&&tam+t>200000)break; corpo[c].push(o); fatia.push(l[i]); tam+=t; i++;}
+      const txt=JSON.stringify(corpo);
+      const r=await fetch(NUVEM+'/enviar',{method:'POST',body:txt,keepalive:txt.length<30000});
+      const j=await r.json(); if(!j||!j.ok)throw new Error((j&&j.erro)||'erro');
+      fatia.forEach(([c,o])=>{nvEnv[NV_TIPO[c]+':'+o.id]=tEm(o.em);}); nvGuardaEnv();}
+    nvStatus('☁️ Tudo guardado na nuvem ✓');
+  }catch(e){nvStatus('☁️ Sem internet agora: ficou guardado neste aparelho e vai pra nuvem depois.');}
+  finally{nvRodando=false; if(nvDeNovo){nvDeNovo=false; nvAgenda(1500);}}}
+function nvAgenda(ms){if(db)return; clearTimeout(nvT); nvT=setTimeout(nvManda,ms==null?2500:ms);}
+function nvTraz(){if(db)return Promise.resolve();
+  return fetch(NUVEM+'/ler',{cache:'no-store'}).then(r=>r.json()).then(x=>{if(!x||!x.ok)return; let n=0; const alvo=NV_ALVO();
+    for(const campo in NV_TIPO)(x[campo]||[]).forEach(o=>{if(!o||!o.id)return; const A=alvo[campo];
+      if(junta(o,A)){n++; try{localStorage.setItem(NV_LS[campo]+o.id,JSON.stringify(o));}catch(e){}}
+      if(A[o.id]&&tEm(A[o.id].em)===tEm(o.em))nvEnv[NV_TIPO[campo]+':'+o.id]=tEm(o.em);});
+    nvGuardaEnv();
+    if(n){if(V.length&&foco.hidden)render(); if(!$('#musica').hidden&&$('#mFoco').hidden)mRender();}
+  }).catch(()=>{});}
 const dlgExp=$('#dlgExp');
 $('#btnExp').addEventListener('click',()=>{const x=escolhas(); $('#expMsg').textContent=`${x.notas.length} vídeos, ${x.canais.length} canais e ${x.musicas.length} músicas pra mandar.`; dlgExp.showModal();});
 $('#expFecha').addEventListener('click',()=>dlgExp.close());
@@ -617,7 +652,7 @@ $('#expArq').addEventListener('change',e=>{const f=e.target.files&&e.target.file
   (x.notas||[]).forEach(o=>{if(junta(o,N)){n++; try{localStorage.setItem('nota:'+o.id,JSON.stringify(o));}catch(e){} if(db)db.doc('notas/'+o.id).set(o).catch(()=>{});}});
   (x.canais||[]).forEach(o=>{if(junta(o,C)){n++; try{localStorage.setItem('canal:'+o.id,JSON.stringify(o));}catch(e){} if(db)db.doc('canais/'+o.id).set(o).catch(()=>{});}});
   (x.musicas||[]).forEach(o=>{if(junta(o,ML)){n++; try{localStorage.setItem('mus:'+o.id,JSON.stringify(o));}catch(e){} if(db)db.doc('musicas/'+o.id).set(o).catch(()=>{});}});
-  $('#expMsg').textContent=n?`✓ Trouxe ${n} escolhas do arquivo.`:'Nada novo nesse arquivo.'; render(); if(!$('#musica').hidden)mRender();}).catch(()=>{$('#expMsg').textContent='Esse arquivo não deu pra ler.';}); e.target.value='';});
+  $('#expMsg').textContent=n?`✓ Trouxe ${n} escolhas do arquivo.`:'Nada novo nesse arquivo.'; if(n)nvAgenda(500); render(); if(!$('#musica').hidden)mRender();}).catch(()=>{$('#expMsg').textContent='Esse arquivo não deu pra ler.';}); e.target.value='';});
 function ditadoWeb(){const SR=window.SpeechRecognition||window.webkitSpeechRecognition; if(!SR)return null; let rec=null,fin=null,est=null;
   return {onFinal(f){fin=f;},onState(f){est=f;},
     start(){return new Promise((ok,no)=>{try{rec=new SR(); rec.lang='pt-BR'; rec.interimResults=false; rec.continuous=false;
@@ -627,7 +662,9 @@ function ditadoWeb(){const SR=window.SpeechRecognition||window.webkitSpeechRecog
     stop(){try{if(rec)rec.stop();}catch(e){} return Promise.resolve();}};}
 
 const cl=window.claude;
-if(!(cl&&cl.use))aviso.textContent='💾 Suas escolhas ficam salvas neste aparelho. Pra eu ler, toque em 📤 Mandar pro Claude.';
+if(!(cl&&cl.use)){nvStatus('☁️ Conferindo a nuvem…'); Promise.all([baseP.catch(()=>{}),nvTraz()]).then(()=>nvAgenda(800));
+  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')nvManda();});
+  window.addEventListener('online',()=>nvAgenda(1000));}
 if(cl&&cl.use){
   aviso.textContent='Carregando as suas notas…';
   const t=setTimeout(()=>{if(!carregou)aviso.textContent='As notas estão demorando pra carregar. Você já pode avaliar; elas são salvas assim que a conexão voltar.';},10000);
