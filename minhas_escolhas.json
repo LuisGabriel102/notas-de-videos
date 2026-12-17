@@ -1,9 +1,9 @@
 {
- "exportado": "2026-12-16 13:10 (do artefato Claude antes de trocar de conta)",
+ "exportado": "2026-12-17T13:32:37Z",
  "notas": [
   {
-   "e": 0,
-   "em": 1797430000000,
+   "e": 2,
+   "em": 1797440696113,
    "id": "5HK_pxEYn1Q",
    "mais": false,
    "n": "(Claude anotou do chat, 16/12) Larguei porque não aprofundava: contava um pouco de cada um e pulava pro próximo.",
@@ -129,6 +129,627 @@
     "aprofunda"
    ],
    "top": false
+  },
+  {
+   "id": "W4AVFOYFZXY",
+   "e": 3,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "nemfede"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440657056
+  },
+  {
+   "id": "UKnoM4OJfCU",
+   "e": 4,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "explica"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440660943
+  },
+  {
+   "id": "6Lnf9aaEBrc",
+   "e": 5,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "apresentador",
+    "ritmo"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440665121
+  },
+  {
+   "id": "YAeR1zX4KdY",
+   "e": 3,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "nemfede"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440671801
+  },
+  {
+   "id": "YovmuYO6pQo",
+   "e": 3,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "nemfede"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440674281
+  },
+  {
+   "id": "LI6Mneq1Nq0",
+   "e": 3,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "nemfede"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440678137
+  },
+  {
+   "id": "zdduBz1YZJA",
+   "e": 5,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "besteirol"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440707120
+  },
+  {
+   "id": "m1zAEDCkQfg",
+   "e": 5,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "aprofunda",
+    "explica",
+    "apresentador",
+    "ritmo"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440714232
+  },
+  {
+   "id": "I4OB36SQjIA",
+   "e": 5,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "aprofunda",
+    "explica",
+    "apresentador"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440742584
+  },
+  {
+   "id": "eQwOPegxMXk",
+   "e": 4,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "apresentador",
+    "aprofunda"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440759447
+  },
+  {
+   "id": "qlO04h8zvdw",
+   "e": 4,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "visual"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440764352
+  },
+  {
+   "id": "ibNPaUZnfEE",
+   "e": 4,
+   "n": "ja assiti umas duas vezzes perdeu a graca ",
+   "top": false,
+   "oculto": false,
+   "tags": [],
+   "mais": false,
+   "r": "",
+   "em": 1797440782225
+  },
+  {
+   "id": "KLF22uJS2JQ",
+   "e": 3,
+   "n": "comecou a dar spoiler do jogo",
+   "top": false,
+   "oculto": false,
+   "tags": [],
+   "mais": false,
+   "r": "",
+   "em": 1797440798305
+  },
+  {
+   "id": "3Y08GjEEqvE",
+   "e": 3,
+   "n": "perdeu a graca no mio do video ",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "nemfede"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440820311
+  },
+  {
+   "id": "3Zt2oYK-ky0",
+   "e": 3,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "esquecivel"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440829688
+  },
+  {
+   "id": "OwhwlatmlX4",
+   "e": 3,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "esquecivel"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440831703
+  },
+  {
+   "id": "qDWmViyveyo",
+   "e": 3,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "esquecivel"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440833809
+  },
+  {
+   "id": "tDikzclN23M",
+   "e": 3,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "esquecivel"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440837456
+  },
+  {
+   "id": "GbaB4b8rC-E",
+   "e": 0,
+   "n": "nem lembro de ter assitido esse ",
+   "top": false,
+   "oculto": false,
+   "tags": [],
+   "mais": false,
+   "r": "",
+   "em": 1797440849810
+  },
+  {
+   "id": "jVeKBn2d5wQ",
+   "e": 3,
+   "n": "so a historia que é muito comfusa ou nao foi bem apresentada ",
+   "top": false,
+   "oculto": false,
+   "tags": [],
+   "mais": false,
+   "r": "",
+   "em": 1797440885467
+  },
+  {
+   "id": "GW9KW6A5DhI",
+   "e": 2,
+   "n": "nao me pegou ",
+   "top": false,
+   "oculto": false,
+   "tags": [],
+   "mais": false,
+   "r": "",
+   "em": 1797440896545
+  },
+  {
+   "id": "CKZVHLDxryg",
+   "e": 4,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "aprofunda"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440906924
+  },
+  {
+   "id": "WJNxbEKlAa4",
+   "e": 4,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "aprofunda"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440910423
+  },
+  {
+   "id": "jWdGgdGlA74",
+   "e": 4,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "aprofunda",
+    "explica"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440916992
+  },
+  {
+   "id": "iLOqlH92Zek",
+   "e": 4,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "aprofunda",
+    "explica"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440921203
+  },
+  {
+   "id": "w353yMowNSo",
+   "e": 4,
+   "n": "eu assiti mas sem querer voltei",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "aprofunda"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440946816
+  },
+  {
+   "id": "79f9lAU1FL8",
+   "e": 3,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "esquecivel"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440950079
+  },
+  {
+   "id": "Q45nYIDYGJ0",
+   "e": 4,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "explica",
+    "apresentador",
+    "ritmo"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440955042
+  },
+  {
+   "id": "0K1JRw51HKY",
+   "e": 4,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "explica",
+    "apresentador",
+    "ritmo"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440961016
+  },
+  {
+   "id": "zQvVP8PFxSk",
+   "e": 4,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "aprofunda",
+    "explica",
+    "apresentador"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797440969381
+  },
+  {
+   "id": "6MoggEyslkk",
+   "e": 5,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "aprofunda",
+    "explica",
+    "emocionou"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797441018296
+  },
+  {
+   "id": "5jFyE9Z2EDs",
+   "e": 3,
+   "n": "esqueci de continuar",
+   "top": false,
+   "oculto": false,
+   "tags": [],
+   "mais": false,
+   "r": "",
+   "em": 1797441029261
+  },
+  {
+   "id": "QSh7MgVeXfY",
+   "e": 3,
+   "n": "esqueci de continuar",
+   "top": false,
+   "oculto": false,
+   "tags": [],
+   "mais": false,
+   "r": "",
+   "em": 1797441045672
+  },
+  {
+   "id": "ugt6LfBiRyY",
+   "e": 1,
+   "n": "foi so de utilidades ",
+   "top": false,
+   "oculto": false,
+   "tags": [],
+   "mais": false,
+   "r": "",
+   "em": 1797441060908
+  },
+  {
+   "id": "9BPq8RoNjkE",
+   "e": 3,
+   "n": "esqueci de continuar ",
+   "top": false,
+   "oculto": false,
+   "tags": [],
+   "mais": false,
+   "r": "",
+   "em": 1797441075938
+  },
+  {
+   "id": "gdYPg1ZGNxo",
+   "e": 5,
+   "n": "amei perfeicao ",
+   "top": true,
+   "oculto": false,
+   "tags": [
+    "aprofunda",
+    "explica",
+    "apresentador",
+    "ritmo",
+    "emocionou",
+    "aprendi",
+    "visual",
+    "veriadenovo"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797441094678
+  },
+  {
+   "id": "piCmymoqQbg",
+   "e": 3,
+   "n": "nao continuei porque achei que era romance vou tentar assitir de novo ",
+   "top": false,
+   "oculto": false,
+   "tags": [],
+   "mais": false,
+   "r": "",
+   "em": 1797441137757
+  },
+  {
+   "id": "N9-CoskDcfQ",
+   "e": 2,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "perdiinteresse"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797441148936
+  },
+  {
+   "id": "6IpPCWY1C50",
+   "e": 3,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "esquecivel"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797441155584
+  },
+  {
+   "id": "xshwINQM7Qs",
+   "e": 3,
+   "n": "a historia nao me pegou ",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "esquecivel"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797441173903
+  },
+  {
+   "id": "wt1vffC1m-U",
+   "e": 3,
+   "n": "nao me pegou ",
+   "top": false,
+   "oculto": false,
+   "tags": [],
+   "mais": false,
+   "r": "",
+   "em": 1797441183891
+  },
+  {
+   "id": "iWNnSOWsAnk",
+   "e": 3,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "esquecivel"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797441202102
+  },
+  {
+   "id": "GqfRYFTRf6s",
+   "e": 3,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "esquecivel"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797441205541
+  },
+  {
+   "id": "VcIBEqHUpaw",
+   "e": 4,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "aprofunda",
+    "explica",
+    "apresentador"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797441213183
+  },
+  {
+   "id": "_6x3K_RKyrU",
+   "e": 4,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "aprofunda",
+    "explica",
+    "apresentador"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797441218030
+  },
+  {
+   "id": "hfatExLZFGo",
+   "e": 4,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "aprofunda",
+    "explica",
+    "apresentador"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797441222174
+  },
+  {
+   "id": "x4alfK3kbjc",
+   "e": 5,
+   "n": "",
+   "top": false,
+   "oculto": false,
+   "tags": [
+    "aprofunda",
+    "explica",
+    "apresentador"
+   ],
+   "mais": false,
+   "r": "",
+   "em": 1797441226894
   }
  ],
  "canais": [
@@ -157,5 +778,2309 @@
    "s": "asvezes"
   }
  ],
- "musicas": []
+ "musicas": [
+  {
+   "uso": [
+    "esteira",
+    "meio"
+   ],
+   "id": "eANbxzKUafk",
+   "em": "2026-12-16T17:15:16.255Z",
+   "en": "animada",
+   "rel": "gosto"
+  },
+  {
+   "rel": "amo",
+   "id": "UqCGpVESzz8",
+   "em": "2026-12-16T17:15:33.918Z",
+   "en": "media",
+   "uso": [
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "fase",
+   "id": "t5DjR7IDoTc",
+   "em": "2026-12-16T17:15:42.302Z",
+   "en": "tranquila"
+  },
+  {
+   "rel": "gosto",
+   "id": "esMMHzePMVk",
+   "em": "2026-12-16T17:15:51.758Z",
+   "en": "tranquila",
+   "uso": [
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "AGgfFGrN88s",
+   "em": "2026-12-16T17:17:00.783Z",
+   "en": "tranquila",
+   "uso": [
+    "meio"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "v7m01HL-dGk",
+   "em": "2026-12-16T17:17:09.198Z",
+   "en": "tranquila",
+   "uso": [
+    "meio"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "KKvfrumjnEA",
+   "em": "2026-12-16T17:17:24.678Z",
+   "en": "media",
+   "uso": [
+    "meio"
+   ]
+  },
+  {
+   "rel": "fase",
+   "id": "zKFzKIa_pIM",
+   "em": "2026-12-16T17:17:28.566Z",
+   "en": "media"
+  },
+  {
+   "rel": "gosto",
+   "id": "cOfFWiVMUXs",
+   "em": "2026-12-16T17:17:41.902Z",
+   "en": "tranquila",
+   "uso": [
+    "meio"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "0LjnkXRcsdA",
+   "em": "2026-12-16T17:17:44.678Z",
+   "en": "media",
+   "uso": [
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "pVQYWPSRfPk",
+   "em": "2026-12-16T17:17:49.935Z",
+   "en": "animada",
+   "uso": [
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "cGSNuOjAOkg",
+   "em": "2026-12-16T17:17:54.383Z",
+   "uso": [
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "sOv0hENoQnE",
+   "em": "2026-12-16T17:17:59.215Z",
+   "en": "tranquila",
+   "uso": [
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "npxABqbmfcY",
+   "em": "2026-12-16T17:18:02.366Z",
+   "uso": [
+    "pedalar"
+   ],
+   "en": "agitada"
+  },
+  {
+   "rel": "gosto",
+   "id": "HMQlkbXjSTM",
+   "em": "2026-12-16T17:18:11.345Z",
+   "en": "animada",
+   "uso": [
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "ktlTHw6jRFY",
+   "em": "2026-12-16T17:18:14.718Z",
+   "en": "agitada",
+   "uso": [
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "bQJfTKf-reI",
+   "em": "2026-12-16T17:18:17.459Z",
+   "en": "agitada",
+   "uso": [
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "fase",
+   "id": "xDtxAHzdaY0",
+   "em": "2026-12-16T17:18:24.103Z",
+   "en": "animada"
+  },
+  {
+   "rel": "amo",
+   "id": "EMMkETOLB74",
+   "em": "2026-12-16T17:18:30.824Z",
+   "en": "tranquila",
+   "uso": [
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "yUzLazqHFII",
+   "em": "2026-12-16T17:18:39.215Z",
+   "en": "media",
+   "uso": [
+    "meio",
+    "pedalar",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "fase",
+   "id": "TnfQPspfD3w",
+   "em": "2026-12-16T17:18:44.023Z"
+  },
+  {
+   "rel": "fase",
+   "id": "Zs80PcouzXo",
+   "em": "2026-12-16T17:22:02.288Z",
+   "en": "animada"
+  },
+  {
+   "rel": "fase",
+   "id": "0Vx-3PtzpGI",
+   "em": "2026-12-16T17:22:16.008Z",
+   "en": "animada"
+  },
+  {
+   "rel": "fase",
+   "id": "vA3praIBO8c",
+   "em": "2026-12-16T17:22:33.116Z"
+  },
+  {
+   "rel": "fase",
+   "id": "_0yca-HbKG4",
+   "em": "2026-12-16T17:22:44.448Z"
+  },
+  {
+   "rel": "gosto",
+   "id": "z0HqMikAp8o",
+   "em": "2026-12-16T17:22:58.752Z",
+   "en": "media",
+   "uso": [
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "1V-qpa9MGJ0",
+   "em": "2026-12-16T17:23:05.097Z",
+   "uso": [
+    "esteira",
+    "meio",
+    "pedalar"
+   ],
+   "en": "media"
+  },
+  {
+   "rel": "amo",
+   "id": "HQcCpmz7KqM",
+   "em": "2026-12-16T17:23:12.560Z",
+   "en": "media",
+   "uso": [
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "7QIO9n-tpVs",
+   "em": "2026-12-16T17:23:19.072Z",
+   "uso": [
+    "meio",
+    "esteira"
+   ],
+   "en": "tranquila"
+  },
+  {
+   "rel": "gosto",
+   "id": "plgeL3zMxP0",
+   "em": "2026-12-16T17:23:25.708Z",
+   "en": "tranquila",
+   "uso": [
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "-_OPJ2d86kE",
+   "em": "2026-12-16T17:23:29.956Z",
+   "en": "animada",
+   "uso": [
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "VcQIpQB4Fiw",
+   "em": "2026-12-16T17:23:34.926Z",
+   "en": "tranquila",
+   "uso": [
+    "esteira",
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "-J9FuvPmMoI",
+   "em": "2026-12-16T17:23:40.545Z",
+   "en": "tranquila",
+   "uso": [
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "H2br37QcFuk",
+   "em": "2026-12-16T17:23:43.741Z",
+   "uso": [
+    "pedalar"
+   ],
+   "en": "agitada"
+  },
+  {
+   "rel": "gosto",
+   "id": "wqkOVrBXRw0",
+   "em": "2026-12-16T17:25:55.453Z"
+  },
+  {
+   "rel": "clima",
+   "id": "f9U4v17rHr0",
+   "em": "2026-12-16T17:31:03.463Z"
+  },
+  {
+   "rel": "fora",
+   "id": "d11xns8lE4w",
+   "em": "2026-12-16T17:31:20.702Z"
+  },
+  {
+   "rel": "amo",
+   "id": "2XBp5YgYoEY",
+   "em": "2026-12-16T17:31:33.783Z",
+   "en": "tranquila",
+   "uso": [
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "3a-q7vPa-UU",
+   "em": "2026-12-16T17:31:50.534Z",
+   "en": "media",
+   "uso": [
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "fora",
+   "id": "jUU1Fpc1Sic",
+   "em": "2026-12-16T17:35:06.701Z"
+  },
+  {
+   "rel": "amo",
+   "id": "vhumOLNSSJY",
+   "em": "2026-12-16T17:35:28.409Z",
+   "en": "agitada",
+   "uso": [
+    "meio",
+    "pedalar",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "F90Cw4l-8NY",
+   "em": "2026-12-16T17:35:38.831Z",
+   "en": "animada",
+   "uso": [
+    "meio",
+    "esteira",
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "OZaHk0h_axE",
+   "em": "2026-12-16T17:35:54.314Z",
+   "en": "tranquila",
+   "uso": [
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "8AUN2XU73MU",
+   "em": "2026-12-16T17:36:19.881Z",
+   "en": "tranquila",
+   "uso": [
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "a2GujJZfXpg",
+   "em": "2026-12-16T17:36:23.436Z",
+   "uso": [
+    "meio",
+    "esteira",
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "aoduQLwSVnQ",
+   "em": "2026-12-16T17:36:27.261Z",
+   "uso": [
+    "esteira",
+    "meio",
+    "pedalar"
+   ],
+   "en": "animada"
+  },
+  {
+   "rel": "amo",
+   "id": "ZU7LPe7cOQw",
+   "em": "2026-12-16T17:36:29.884Z",
+   "uso": [
+    "esteira",
+    "meio",
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "ND0P-Rdea6I",
+   "em": "2026-12-16T17:36:32.612Z",
+   "uso": [
+    "esteira",
+    "meio",
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "YvTSqD_zbCA",
+   "em": "2026-12-16T17:36:35.397Z",
+   "uso": [
+    "esteira",
+    "meio",
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "fbHbTBP_u7U",
+   "em": "2026-12-16T17:37:01.267Z",
+   "en": "animada",
+   "uso": [
+    "meio",
+    "pedalar",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "aM8zjqonD2c",
+   "em": "2026-12-16T17:37:03.996Z",
+   "uso": [
+    "esteira",
+    "meio",
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "ENgNnR6pAZQ",
+   "em": "2026-12-16T17:37:06.836Z",
+   "uso": [
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "Em7vc8NWUNY",
+   "em": "2026-12-16T17:47:52.055Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "L3wKzyIN1yk",
+   "em": "2026-12-16T17:47:55.999Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "O2ILOw06g40",
+   "em": "2026-12-16T17:48:09.611Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "HNkfAjBjqdI",
+   "em": "2026-12-16T17:48:14.179Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "lgmsRL8uIc0",
+   "em": "2026-12-16T17:48:18.547Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "aKTifWY_5y8",
+   "em": "2026-12-16T17:48:23.900Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "x1O6OarFwz8",
+   "em": "2026-12-16T17:48:28.963Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "fxHjlCBHuzA",
+   "em": "2026-12-16T17:48:30.787Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "Fplgu4VVb94",
+   "em": "2026-12-16T17:48:33.136Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "WPAE-cEbycI",
+   "em": "2026-12-16T17:48:34.551Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "clima": [
+    "sim"
+   ],
+   "id": "FrLspCwnGgc",
+   "em": "2026-12-16T17:48:37.647Z",
+   "rel": "gosto"
+  },
+  {
+   "clima": [
+    "sim"
+   ],
+   "id": "EX20caoPdwU",
+   "em": "2026-12-16T17:48:45.943Z",
+   "rel": "gosto"
+  },
+  {
+   "rel": "fora",
+   "id": "D8YP4mZUv10",
+   "em": "2026-12-16T17:48:55.868Z"
+  },
+  {
+   "clima": [
+    "sim"
+   ],
+   "id": "t3ArEMAr6J4",
+   "em": "2026-12-16T17:49:06.851Z",
+   "rel": "gosto"
+  },
+  {
+   "clima": [
+    "sim"
+   ],
+   "id": "axs8qZjyyl0",
+   "em": "2026-12-16T17:49:16.719Z",
+   "rel": "amo"
+  },
+  {
+   "clima": [
+    "sim"
+   ],
+   "id": "sPV_t8YMW_k",
+   "em": "2026-12-16T17:49:31.067Z",
+   "rel": "amo"
+  },
+  {
+   "rel": "amo",
+   "id": "2xomWWncop0",
+   "em": "2026-12-16T17:49:35.883Z",
+   "en": "animada",
+   "uso": [
+    "esteira",
+    "meio",
+    "pedalar"
+   ]
+  },
+  {
+   "clima": [
+    "sim"
+   ],
+   "id": "mHSnuL-LGNU",
+   "em": "2026-12-16T17:49:43.739Z",
+   "rel": "amo"
+  },
+  {
+   "rel": "gosto",
+   "id": "VbfpW0pbvaU",
+   "em": "2026-12-16T17:49:48.124Z",
+   "en": "animada",
+   "uso": [
+    "esteira",
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "Fw4QgVU7v5E",
+   "em": "2026-12-16T17:50:07.323Z",
+   "en": "animada",
+   "uso": [
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "xJG1qfm9v7Y",
+   "em": "2026-12-16T17:50:11.163Z",
+   "uso": [
+    "meio",
+    "pedalar",
+    "esteira"
+   ],
+   "en": "media"
+  },
+  {
+   "rel": "fase",
+   "id": "Mo5hVnLf3yg",
+   "em": "2026-12-16T17:53:11.380Z"
+  },
+  {
+   "rel": "fase",
+   "id": "2vlDbPsF-to",
+   "em": "2026-12-16T17:53:12.980Z"
+  },
+  {
+   "rel": "fase",
+   "id": "R66c34g3hyA",
+   "em": "2026-12-16T17:53:22.716Z"
+  },
+  {
+   "rel": "fase",
+   "id": "YsZVZU-98TY",
+   "em": "2026-12-16T17:53:30.204Z"
+  },
+  {
+   "rel": "amo",
+   "id": "68i1b0LR6qI",
+   "em": "2026-12-16T17:53:36.173Z",
+   "en": "animada",
+   "uso": [
+    "esteira",
+    "meio"
+   ]
+  },
+  {
+   "rel": "fase",
+   "id": "ytQ5CYE1VZw",
+   "em": "2026-12-16T17:53:43.820Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "RjCbe57gUPo",
+   "em": "2026-12-16T17:53:48.221Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "DD-Gbps4pR4",
+   "em": "2026-12-16T17:53:51.125Z",
+   "en": "agitada",
+   "uso": [
+    "esteira",
+    "meio",
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "lY2yjAdbvdQ",
+   "em": "2026-12-16T17:54:07.421Z",
+   "clima": [
+    "sim"
+   ],
+   "en": "animada"
+  },
+  {
+   "rel": "gosto",
+   "id": "NabGc3aYxno",
+   "em": "2026-12-16T17:54:10.389Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "3Whrzd_9KO8",
+   "em": "2026-12-16T17:54:13.829Z",
+   "en": "agitada",
+   "uso": [
+    "esteira",
+    "meio",
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "QcknG8xuw5U",
+   "em": "2026-12-16T17:54:16.597Z",
+   "uso": [
+    "esteira",
+    "meio",
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "aJ5IzGBnWAc",
+   "em": "2026-12-16T17:54:27.109Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "bX53VrDGANI",
+   "em": "2026-12-16T17:54:40.973Z",
+   "en": "media",
+   "uso": [
+    "esteira",
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "Ec-nGsy1Igw",
+   "em": "2026-12-16T17:54:44.109Z",
+   "en": "agitada",
+   "uso": [
+    "esteira",
+    "meio",
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "XZX7GI9C6Tw",
+   "em": "2026-12-16T17:54:46.981Z",
+   "en": "agitada",
+   "uso": [
+    "esteira",
+    "meio",
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "8GMoH_nJjJ0",
+   "em": "2026-12-16T17:54:49.540Z",
+   "en": "agitada",
+   "uso": [
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "t-899cQA00g",
+   "em": "2026-12-16T17:54:54.446Z",
+   "uso": [
+    "esteira",
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "SBy7XB5XKQU",
+   "em": "2026-12-16T17:54:56.201Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "m3nUX_OjrhY",
+   "em": "2026-12-16T17:54:59.549Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "Qd06HOE4_dY",
+   "em": "2026-12-16T17:55:01.045Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "clzpXFf_f80",
+   "em": "2026-12-16T17:55:37.806Z",
+   "en": "animada",
+   "uso": [
+    "esteira",
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "R3oILTmj4vA",
+   "em": "2026-12-16T17:55:40.261Z",
+   "en": "agitada",
+   "uso": [
+    "esteira",
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "7aWshl3Djfo",
+   "em": "2026-12-16T17:55:43.501Z",
+   "uso": [
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "fbCtipc2mZs",
+   "em": "2026-12-16T17:55:48.796Z",
+   "uso": [
+    "pedalar",
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "F5tSoaJ93ac",
+   "em": "2026-12-16T17:55:51.182Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "NoR9zrJiSLc",
+   "em": "2026-12-16T17:55:53.190Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "6io0g7WuHaI",
+   "em": "2026-12-16T17:56:03.381Z",
+   "en": "agitada",
+   "uso": [
+    "esteira",
+    "meio",
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "W_s6KCmaVcU",
+   "em": "2026-12-16T17:56:06.101Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "i6wCxoiIxiM",
+   "em": "2026-12-16T17:56:08.357Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "4wOLVrGHiIU",
+   "em": "2026-12-16T17:56:17.346Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "fora",
+   "id": "7xfU64JGL_A",
+   "em": "2026-12-16T17:56:33.174Z"
+  },
+  {
+   "rel": "fora",
+   "id": "9kznlAwE-8o",
+   "em": "2026-12-16T17:56:40.101Z"
+  },
+  {
+   "rel": "fora",
+   "id": "RCDItRwm8UU",
+   "em": "2026-12-16T17:56:47.802Z"
+  },
+  {
+   "rel": "gosto",
+   "id": "6wCe1Iv-a5E",
+   "em": "2026-12-16T17:57:46.141Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "SYEwhFOLUS4",
+   "em": "2026-12-16T17:57:50.321Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "fase",
+   "id": "g7aFvP-veEI",
+   "em": "2026-12-16T17:58:00.497Z"
+  },
+  {
+   "rel": "fase",
+   "id": "Rvnbs7zUXbE",
+   "em": "2026-12-16T17:58:12.338Z"
+  },
+  {
+   "clima": [
+    "sim"
+   ],
+   "id": "w0u134iUhY4",
+   "em": "2026-12-16T17:58:21.285Z"
+  },
+  {
+   "rel": "amo",
+   "id": "9sDcFCfToVg",
+   "em": "2026-12-16T17:58:29.182Z",
+   "uso": [
+    "esteira",
+    "meio"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "Cn89FZ9Qsq4",
+   "em": "2026-12-16T17:58:39.994Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "xaGFxoMDQkM",
+   "em": "2026-12-16T18:00:13.862Z",
+   "en": "media",
+   "uso": [
+    "esteira",
+    "meio"
+   ]
+  },
+  {
+   "rel": "fase",
+   "id": "H1z3sMbsxTg",
+   "em": "2026-12-16T18:02:06.626Z"
+  },
+  {
+   "rel": "gosto",
+   "id": "XkoROdHbtY4",
+   "em": "2026-12-16T18:02:23.762Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "WPDpgSBEWaI",
+   "em": "2026-12-16T18:02:55.115Z",
+   "en": "tranquila",
+   "uso": [
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "_Oxl6YwzFng",
+   "em": "2026-12-16T18:05:05.323Z",
+   "en": "tranquila",
+   "uso": [
+    "esteira",
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "BzSzwqb-OEE",
+   "em": "2026-12-16T18:05:11.131Z",
+   "en": "agitada",
+   "uso": [
+    "pedalar",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "QW4zEtPxmcE",
+   "em": "2026-12-16T18:06:08.196Z",
+   "clima": [
+    "sim"
+   ],
+   "en": "tranquila"
+  },
+  {
+   "rel": "amo",
+   "id": "udwtU4OtQRM",
+   "em": "2026-12-16T18:06:12.771Z",
+   "en": "animada",
+   "uso": [
+    "esteira",
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "iV2UJPwueEk",
+   "em": "2026-12-16T18:06:16.668Z",
+   "en": "agitada",
+   "uso": [
+    "esteira",
+    "meio",
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "sPivSOJWjAk",
+   "em": "2026-12-16T18:06:26.027Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "fase",
+   "id": "wL8DVHuWI7Y",
+   "em": "2026-12-16T18:06:34.059Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "fase",
+   "id": "mkBNG68Khlc",
+   "em": "2026-12-16T18:06:39.252Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "1Re0ogJZhz8",
+   "em": "2026-12-16T18:06:50.284Z",
+   "en": "animada",
+   "uso": [
+    "esteira",
+    "meio"
+   ]
+  },
+  {
+   "rel": "fase",
+   "id": "eiexAeiWLzE",
+   "em": "2026-12-16T18:06:53.716Z"
+  },
+  {
+   "rel": "gosto",
+   "id": "q74fX9CnqtQ",
+   "em": "2026-12-16T18:07:03.628Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "2aRD72sDzEc",
+   "em": "2026-12-16T18:07:20.932Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "B_Pd4EvwpQY",
+   "em": "2026-12-16T18:07:37.157Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "fase",
+   "id": "Yxe75IFfies",
+   "em": "2026-12-16T18:07:47.923Z"
+  },
+  {
+   "rel": "gosto",
+   "id": "YFneaC8GeJA",
+   "em": "2026-12-16T18:08:09.380Z",
+   "uso": [
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "B-jAevjSWiM",
+   "em": "2026-12-16T18:08:14.152Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "wsKw_Astidg",
+   "em": "2026-12-16T18:08:23.968Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "kePuflrrIac",
+   "em": "2026-12-16T18:08:44.396Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "vOXZkm9p_zY",
+   "em": "2026-12-16T18:09:44.445Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "qbW5xta6wfk",
+   "em": "2026-12-16T18:11:41.613Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "V2SVRJ6dcE4",
+   "em": "2026-12-16T18:11:49.461Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "mWRsgZuwf_8",
+   "em": "2026-12-16T18:12:10.765Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "N1Ed12ynSZ4",
+   "em": "2026-12-16T18:12:24.641Z",
+   "en": "agitada",
+   "uso": [
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "hPKLgYXR9_Y",
+   "em": "2026-12-16T18:12:29.513Z",
+   "en": "tranquila",
+   "uso": [
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "3nOdQSxpQsY",
+   "em": "2026-12-16T18:12:40.193Z",
+   "en": "tranquila",
+   "uso": [
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "MpG_ft84IoE",
+   "em": "2026-12-16T18:12:58.521Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "2h_eJ7d6n0s",
+   "em": "2026-12-16T18:13:05.977Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "vUHHi0l8fmU",
+   "em": "2026-12-16T18:13:15.922Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "hufgGusATmQ",
+   "em": "2026-12-16T18:13:26.809Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "AkmJop2WUQA",
+   "em": "2026-12-16T18:13:36.401Z",
+   "uso": [
+    "pedalar"
+   ]
+  },
+  {
+   "uso": [
+    "pedalar"
+   ],
+   "id": "1f6F7tGDcQw",
+   "em": "2026-12-16T18:13:44.433Z"
+  },
+  {
+   "rel": "gosto",
+   "id": "h2XTsWgN0CU",
+   "em": "2026-12-16T18:13:52.154Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "wXhTHyIgQ_U",
+   "em": "2026-12-16T18:13:55.294Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "ZyYgSlAy5Pg",
+   "em": "2026-12-16T18:14:05.289Z",
+   "en": "tranquila",
+   "uso": [
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "3VFzXs5tFjk",
+   "em": "2026-12-16T18:14:16.210Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "pFOinFPctHs",
+   "em": "2026-12-16T18:14:41.266Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "clima": [
+    "sim"
+   ],
+   "id": "ZdGzemLexLw",
+   "em": "2026-12-16T18:14:49.834Z"
+  },
+  {
+   "clima": [
+    "sim"
+   ],
+   "id": "NmSkiFSX3vE",
+   "em": "2026-12-16T18:14:52.014Z"
+  },
+  {
+   "clima": [
+    "sim"
+   ],
+   "id": "qcoV0i-mHDo",
+   "em": "2026-12-16T18:15:00.358Z"
+  },
+  {
+   "rel": "amo",
+   "id": "FX12wUBtxxY",
+   "em": "2026-12-16T18:15:27.115Z",
+   "en": "animada",
+   "uso": [
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "v5pocUKo5L4",
+   "em": "2026-12-16T18:15:29.738Z"
+  },
+  {
+   "rel": "amo",
+   "id": "YqBwrKhjRNI",
+   "em": "2026-12-16T18:15:35.834Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "cNld-AHw-Wg",
+   "em": "2026-12-16T18:15:47.682Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "y1Kok1uqnRo",
+   "em": "2026-12-16T18:16:03.882Z",
+   "en": "animada",
+   "uso": [
+    "esteira",
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "Pwxj9wDh4lY",
+   "em": "2026-12-16T18:16:14.375Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "Lv6IvFace4s",
+   "em": "2026-12-16T18:16:22.626Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "wWiwx0Q0NF0",
+   "em": "2026-12-16T18:16:26.458Z",
+   "en": "agitada",
+   "uso": [
+    "meio",
+    "pedalar",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "hziJ_lbJErY",
+   "em": "2026-12-16T18:16:30.794Z",
+   "en": "animada",
+   "uso": [
+    "pedalar",
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "_T_9q67f8BM",
+   "em": "2026-12-16T18:16:34.339Z",
+   "en": "animada",
+   "uso": [
+    "esteira",
+    "meio",
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "jlu9a33RNiY",
+   "em": "2026-12-16T18:16:36.882Z",
+   "en": "animada",
+   "uso": [
+    "esteira",
+    "meio",
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "nena5HNdpRs",
+   "em": "2026-12-16T18:16:39.451Z",
+   "en": "agitada",
+   "uso": [
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "NQOuliLvSLQ",
+   "em": "2026-12-16T18:16:42.170Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "aPKz1kdedkk",
+   "em": "2026-12-16T18:16:43.726Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "-R6_x1YkN4E",
+   "em": "2026-12-16T18:16:55.379Z",
+   "en": "animada",
+   "uso": [
+    "esteira",
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "LNFoSoaectw",
+   "em": "2026-12-16T18:16:58.315Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "YlITcuB_C8w",
+   "em": "2026-12-16T18:17:00.194Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "FCm88wOgw7s",
+   "em": "2026-12-16T18:17:01.867Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "JsKSmUnKXuo",
+   "em": "2026-12-16T18:17:03.410Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "-cm7aabV3ts",
+   "em": "2026-12-16T18:17:04.994Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "N4gD-kGmTiM",
+   "em": "2026-12-16T18:17:07.530Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "uJzNzfyy_Ww",
+   "em": "2026-12-16T18:17:12.362Z",
+   "en": "agitada",
+   "uso": [
+    "esteira",
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "j-RpvIuazmc",
+   "em": "2026-12-16T18:17:15.126Z",
+   "uso": [
+    "esteira",
+    "meio"
+   ],
+   "en": "tranquila"
+  },
+  {
+   "rel": "amo",
+   "id": "Gj-jmBi0aK8",
+   "em": "2026-12-16T18:17:19.099Z",
+   "en": "animada",
+   "uso": [
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "y_fB0IMbq54",
+   "em": "2026-12-16T18:20:52.472Z",
+   "uso": [
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "rTVRGEEczhU",
+   "em": "2026-12-16T18:20:55.379Z",
+   "uso": [
+    "esteira",
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "7aUZtDaxS60",
+   "em": "2026-12-16T18:21:00.363Z",
+   "en": "animada",
+   "uso": [
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "PEM0Vs8jf1w",
+   "em": "2026-12-16T18:21:13.979Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "u2ah9tWTkmk",
+   "em": "2026-12-16T18:21:21.780Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "ZVgHPSyEIqk",
+   "em": "2026-12-16T18:21:34.307Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "JzTaqtxTxbM",
+   "em": "2026-12-16T18:21:48.787Z",
+   "en": "agitada",
+   "uso": [
+    "pedalar",
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "n": "ja tem a versao completa que dei como amo ",
+   "id": "JxRY7SUMIxE",
+   "em": "2026-12-17T12:05:28.691Z",
+   "rel": "amo"
+  },
+  {
+   "n": "ja avaliei o clipe anteriormente",
+   "id": "oi_e7lfDZ4w",
+   "em": "2026-12-17T12:05:38.557Z",
+   "rel": "amo"
+  },
+  {
+   "rel": "gosto",
+   "id": "mk48xRzuNvA",
+   "em": "2026-12-17T12:06:02.695Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "fnlJw9H0xAM",
+   "em": "2026-12-17T12:06:20.080Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "7fZNXieD6MY",
+   "em": "2026-12-17T12:06:33.364Z"
+  },
+  {
+   "rel": "gosto",
+   "id": "8sekyV_o2pM",
+   "em": "2026-12-17T12:06:37.395Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "pBduFwaDRwY",
+   "em": "2026-12-17T12:07:51.764Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "s62BoYE8koE",
+   "em": "2026-12-17T12:10:50.132Z",
+   "en": "media",
+   "uso": [
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "2NOPBpwitWY",
+   "em": "2026-12-17T12:11:10.556Z",
+   "en": "media",
+   "uso": [
+    "esteira",
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "ajRHlhqY2gM",
+   "em": "2026-12-17T12:11:25.892Z",
+   "uso": [
+    "meio",
+    "pedalar",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "5xd15LofyDw",
+   "em": "2026-12-17T12:12:16.733Z",
+   "uso": [
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "GssDF5h0SCI",
+   "em": "2026-12-17T12:12:25.942Z",
+   "uso": [
+    "esteira",
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "E2Rj2gQAyPA",
+   "em": "2026-12-17T12:12:28.650Z",
+   "uso": [
+    "esteira",
+    "meio"
+   ],
+   "en": "tranquila"
+  },
+  {
+   "rel": "amo",
+   "id": "FuUXZt_uZFo",
+   "em": "2026-12-17T12:12:31.667Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "nR_ZZf7gy7I",
+   "em": "2026-12-17T12:12:44.213Z",
+   "en": "tranquila",
+   "uso": [
+    "esteira",
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "P-X-iHTe5PI",
+   "em": "2026-12-17T12:12:46.812Z",
+   "uso": [
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "ZjODWsHFo5Y",
+   "em": "2026-12-17T12:12:57.750Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "ubDQ9omgPDY",
+   "em": "2026-12-17T12:12:59.722Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "zTFBJgnNgU4",
+   "em": "2026-12-17T12:13:45.893Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "xiWjulqTquo",
+   "em": "2026-12-17T12:14:11.063Z",
+   "uso": [
+    "pedalar"
+   ],
+   "en": "animada"
+  },
+  {
+   "rel": "gosto",
+   "id": "qtxBG5QLzfE",
+   "em": "2026-12-17T12:14:23.918Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "MbT_grBSt38",
+   "em": "2026-12-17T12:14:40.782Z",
+   "en": "tranquila",
+   "uso": [
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "gRBq7fPITxw",
+   "em": "2026-12-17T12:14:53.429Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "YnitYr8dycc",
+   "em": "2026-12-17T12:14:56.862Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "AQDlu1sKXeI",
+   "em": "2026-12-17T12:14:59.654Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "E4juDZVBLbI",
+   "em": "2026-12-17T12:15:20.531Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "etx69hJYT7E",
+   "em": "2026-12-17T12:15:24.727Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "FrTJBJ7Ql7Q",
+   "em": "2026-12-17T12:15:33.042Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "Rwzy6Qt8gq8",
+   "em": "2026-12-17T12:35:30.971Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "oehLG5LzRLk",
+   "em": "2026-12-17T12:35:42.781Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "ZHq86umoPr8",
+   "em": "2026-12-17T12:35:50.781Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "C9ghe6GPpts",
+   "em": "2026-12-17T12:36:06.742Z",
+   "en": "tranquila",
+   "uso": [
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "dkh65aSrCYM",
+   "em": "2026-12-17T12:36:21.939Z",
+   "en": "tranquila",
+   "uso": [
+    "meio"
+   ]
+  },
+  {
+   "rel": "fase",
+   "id": "VX1XLLg1L8U",
+   "em": "2026-12-17T12:36:36.606Z"
+  },
+  {
+   "rel": "fora",
+   "id": "uf2hLF0zO8M",
+   "em": "2026-12-17T12:36:46.683Z"
+  },
+  {
+   "rel": "gosto",
+   "id": "T4MNyz23eeU",
+   "em": "2026-12-17T12:36:54.448Z",
+   "clima": [],
+   "en": "tranquila",
+   "uso": [
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "WA1W4Sq4NSw",
+   "em": "2026-12-17T12:37:31.844Z",
+   "en": "agitada",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "h-VZgPoDuRw",
+   "em": "2026-12-17T12:37:39.403Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "InpJRvDx9_A",
+   "em": "2026-12-17T12:37:46.627Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "RU4fehH9Tdg",
+   "em": "2026-12-17T12:37:49.519Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "fase",
+   "id": "huWfSQ99Tco",
+   "em": "2026-12-17T12:37:56.828Z"
+  },
+  {
+   "rel": "gosto",
+   "id": "QRQ6XaXZFZ0",
+   "em": "2026-12-17T12:38:00.977Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "gh2wactRyWM",
+   "em": "2026-12-17T12:38:02.696Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "FTFdWtg5WFE",
+   "em": "2026-12-17T12:38:13.612Z",
+   "en": "animada",
+   "uso": [
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "jeTTeLTzDEQ",
+   "em": "2026-12-17T12:38:30.944Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "fase",
+   "id": "HWB7Rmv12d8",
+   "em": "2026-12-17T12:38:45.141Z"
+  },
+  {
+   "rel": "fase",
+   "id": "eXebqmlXmac",
+   "em": "2026-12-17T12:38:58.704Z"
+  },
+  {
+   "rel": "gosto",
+   "id": "bWuHp0YXjKk",
+   "em": "2026-12-17T12:39:06.707Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "fase",
+   "id": "dGdHAyM6FZY",
+   "em": "2026-12-17T12:42:51.013Z"
+  },
+  {
+   "rel": "gosto",
+   "id": "M-FKHj9YlqE",
+   "em": "2026-12-17T12:42:57.606Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "tsmPCi7NKrg",
+   "em": "2026-12-17T12:43:11.849Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "dMeKakdPjN8",
+   "em": "2026-12-17T12:43:20.290Z",
+   "en": "animada",
+   "uso": [
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "dJdLaSxPuY0",
+   "em": "2026-12-17T12:43:22.163Z",
+   "en": "animada",
+   "uso": [
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "gzbLODUb1sA",
+   "em": "2026-12-17T12:43:24.794Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "e6TEZexD9oc",
+   "em": "2026-12-17T12:44:15.081Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "fase",
+   "id": "LjtvF_UuRIU",
+   "em": "2026-12-17T12:46:33.194Z"
+  },
+  {
+   "rel": "amo",
+   "id": "IvbvXRwTx30",
+   "em": "2026-12-17T12:46:41.488Z",
+   "en": "agitada",
+   "uso": [
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "fase",
+   "id": "OUTqP0YBzas",
+   "em": "2026-12-17T12:46:49.045Z"
+  },
+  {
+   "rel": "amo",
+   "id": "DI4sQk462f0",
+   "em": "2026-12-17T12:47:03.296Z",
+   "en": "tranquila",
+   "uso": [
+    "pedalar",
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "M53gBWkk2WM",
+   "em": "2026-12-17T12:48:42.435Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "hst5Ws13qtM",
+   "em": "2026-12-17T12:48:58.314Z",
+   "en": "animada",
+   "uso": [
+    "pedalar",
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "yv94nFU_NxA",
+   "em": "2026-12-17T12:49:09.355Z",
+   "en": "animada",
+   "uso": [
+    "esteira",
+    "meio",
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "TUOtgghiCl8",
+   "em": "2026-12-17T12:49:13.402Z",
+   "en": "animada",
+   "uso": [
+    "esteira",
+    "meio",
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "aZenmeRytEM",
+   "em": "2026-12-17T12:49:20.922Z",
+   "en": "agitada",
+   "uso": [
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "J97ORP768HI",
+   "em": "2026-12-17T12:49:30.906Z",
+   "en": "tranquila",
+   "uso": [
+    "meio",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "j111AX4URR8",
+   "em": "2026-12-17T12:49:48.394Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "3JXUPKS7yCM",
+   "em": "2026-12-17T12:54:45.229Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "tV9d1o9_izQ",
+   "em": "2026-12-17T12:54:48.728Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "beUhxjUiKgA",
+   "em": "2026-12-17T12:54:51.288Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "EcFvRwRaARs",
+   "em": "2026-12-17T12:54:53.120Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "W4C-NEWrnSQ",
+   "em": "2026-12-17T12:55:06.349Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "fase",
+   "id": "iR1sAex__VA",
+   "em": "2026-12-17T13:01:36.747Z"
+  },
+  {
+   "rel": "gosto",
+   "id": "As_4JTmHuW4",
+   "em": "2026-12-17T13:05:14.246Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "_ovdm2yX4MA",
+   "em": "2026-12-17T13:07:04.092Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "sr9eetFKR2Q",
+   "em": "2026-12-17T13:07:20.597Z",
+   "uso": [
+    "meio"
+   ],
+   "en": "tranquila"
+  },
+  {
+   "rel": "amo",
+   "id": "FUyfzz_yo8I",
+   "em": "2026-12-17T13:07:32.696Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "fase",
+   "id": "bWr_3wLkx-M",
+   "em": "2026-12-17T13:07:52.331Z"
+  },
+  {
+   "rel": "gosto",
+   "id": "BHplH-uG3kk",
+   "em": "2026-12-17T13:07:55.511Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "jSfJGr653o0",
+   "em": "2026-12-17T13:07:57.658Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "IVgg1sTS0og",
+   "em": "2026-12-17T13:08:00.111Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "gosto",
+   "id": "Io0fBr1XBUA",
+   "em": "2026-12-17T13:09:07.141Z"
+  },
+  {
+   "rel": "amo",
+   "id": "y8KIsJTd5hU",
+   "em": "2026-12-17T13:09:59.308Z",
+   "en": "tranquila",
+   "uso": [
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "DOAk0qg6hhw",
+   "em": "2026-12-17T13:10:12.346Z",
+   "clima": [
+    "sim"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "ml9A_fG7LH0",
+   "em": "2026-12-17T13:10:31.296Z",
+   "en": "animada",
+   "uso": [
+    "esteira",
+    "meio"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "UYTbYbo4CU8",
+   "em": "2026-12-17T13:10:38.400Z",
+   "en": "agitada",
+   "uso": [
+    "pedalar",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "omrHDUKpfhc",
+   "em": "2026-12-17T13:10:59.613Z",
+   "en": "agitada",
+   "uso": [
+    "esteira",
+    "meio",
+    "pedalar"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "xFutjZEBTXs",
+   "em": "2026-12-17T13:22:54.733Z",
+   "uso": [
+    "meio",
+    "pedalar",
+    "esteira"
+   ]
+  },
+  {
+   "rel": "amo",
+   "id": "dOf604WUgD8",
+   "em": "2026-12-17T13:23:02.192Z",
+   "uso": [
+    "meio",
+    "esteira"
+   ]
+  }
+ ]
 }
